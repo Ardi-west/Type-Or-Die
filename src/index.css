@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette based on Arcade Light Design System */
+  --color-primary: #006e2a;
+  --color-primary-container: #00c853;
+  --color-on-primary-container: #004c1b;
+  --color-secondary: #ba002c;
+  --color-secondary-container: #e9003a;
+  --color-surface: #f8f9fa;
+  --color-surface-container: #edeeef;
+  --color-surface-container-high: #e7e8e9;
+  --color-surface-container-highest: #e1e3e4;
+  --color-outline-variant: #bbcbb8;
+  --color-on-surface-variant: #3c4a3c;
+  --color-on-surface: #191c1d;
+  --color-tertiary: #0058ca;
+  --color-tertiary-container: #89acff;
+
+  --font-headline-lg: "Plus Jakarta Sans";
+  --font-data-lg: "JetBrains Mono";
+}
+
+@layer base {
+  body {
+    @apply bg-surface font-sans text-on-surface;
+  }
+}
+
+@layer utilities {
+  .bg-grid-emerald {
+    background-size: 40px 40px;
+    background-image: radial-gradient(circle, #00c8531a 1px, transparent 1px);
+  }
+  
+  .glass-panel {
+    @apply bg-white/80 backdrop-blur-md border border-outline-variant shadow-sm;
+  }
+
+  .font-label-caps {
+    @apply font-mono text-[10px] sm:text-[12px] font-bold tracking-[0.1em] uppercase;
+  }
+}
